@@ -143,7 +143,7 @@ def exploit(casino, cloned_rng, target=50000):
             balance = new_balance
 
 def main():
-    HOST = "crypto.cbd2026.cloud"
+    HOST = "xxxxxxxxxxxxxxxx"
     PORT = 1337
 
     casino = Casino(HOST, PORT)
